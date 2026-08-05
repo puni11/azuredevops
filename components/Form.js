@@ -139,7 +139,7 @@ export default function Form({ isHomepage=true }) {
             ) : (
               <>
                 <h2 className="text-lg font-bold text-white mb-1">{isHomepage ? "Reserve Your Seat" : "Book Your FREE Career Counseling"}</h2>
-                <p style={{ color: 'rgba(255,255,255,0.65)', fontSize: 13, marginBottom: 24 }}>{isHomepage ? "Next cohort starts 01 August 2026 — spots fill fast." : "Talk to an Azure expert and choose the right learning path."}</p>
+                <p style={{ color: 'rgba(255,255,255,0.65)', fontSize: 13, marginBottom: 24 }}>{isHomepage ? "Next cohort starts 05 September 2026 — spots fill fast." : "Talk to an Azure expert and choose the right learning path."}</p>
 
                 <form onSubmit={handleSubmit} noValidate>
                   <div className="grid grid-cols-1 gap-4 mb-4">
@@ -212,7 +212,7 @@ export default function Form({ isHomepage=true }) {
 
   <span className="relative z-10 flex items-center gap-2">
     <SquareArrowOutUpRightIcon size={16} duration={1} color="#111" />
-    {loading ? "Submitting..." : isHomepage ? "Claim My Seat — August 2026" : "Get Free Counseling"}
+    {loading ? "Submitting..." : isHomepage ? "Claim My Seat — September 2026" : "Get Free Counseling"}
   </span>
 </button>
                 </form>

@@ -58,7 +58,7 @@ export default function PricingAndBatch({ isHomepage=true }) {
                 </div>
                 <div>
                   <h4 className="font-semibold text-lg">Next Cohort Starts</h4>
-                  <p className="text-gray-600">August 03, 2026</p>
+                  <p className="text-gray-600">September 05, 2026</p>
                 </div>
               </div>
 
