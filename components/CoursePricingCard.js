@@ -49,7 +49,7 @@ const CoursePricingCard = () => {
           </div>
           
           <div className="flex items-end gap-3 mb-1">
-            <span className="text-5xl font-extrabold tracking-tight">₹9,999</span>
+            <span className="text-5xl font-extrabold tracking-tight">₹16,999</span>
             <span className="text-lg line-through text-white/50 mb-1.5 font-medium">₹35,000</span>
           </div>
           <p className="text-blue-100 text-sm">(Plus GST)</p>
@@ -59,9 +59,9 @@ const CoursePricingCard = () => {
         <div className="bg-[#0B50B3] rounded-lg p-4 flex items-center gap-3 shadow-inner">
           <Clock size={24} className="text-white flex-shrink-0" />
           <div className="flex flex-col">
-            <p className="font-bold text-white text-[15px]">Offer Ends 31 July, 2026</p>
+            <p className="font-bold text-white text-[15px]">Offer Ends 31 August, 2026</p>
             <p className="text-[13px] mt-0.5">
-              <span className="text-[#FFE55C] font-bold">Save ₹25,000</span> 
+              <span className="text-[#FFE55C] font-bold">Save ₹18,000</span> 
               <span className="text-white/40 mx-2">|</span> 
               <span className="text-blue-100">Seats Filling Fast!</span>
             </p>
@@ -104,7 +104,7 @@ const CoursePricingCard = () => {
           <a href="https://rzp.io/rzp/sM9Ufce" id="enroll_now_pricing" className="bg-gradient-to-b from-[#9D44CF] to-[#7426A3] hover:from-[#b057e3] hover:to-[#8431b8] rounded-lg p-3.5 flex flex-col items-center justify-center transition-all shadow-md w-full">
             <div className="flex items-center gap-2 font-bold text-lg text-white mb-0.5">
                <CreditCard size={20} />
-               Enroll Now – ₹9,999
+               Enroll Now – ₹16,999
             </div>
             <p className="text-purple-100 text-xs font-medium">Secure your seat & start learning</p>
           </a>

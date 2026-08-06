@@ -89,7 +89,7 @@ export default function PricingAndBatch({ isHomepage=true }) {
                 </div>
                 <div>
                   <h4 className="font-semibold text-sm">Batch Starts On</h4>
-                  <p className="text-gray-600">August 03, 2026</p>
+                  <p className="text-gray-600">September 05, 2026</p>
                 </div>
               </div>
 
@@ -174,7 +174,7 @@ export default function PricingAndBatch({ isHomepage=true }) {
             <p className="text-white/80 text-sm mb-6">Complete course package with lifetime portal access.</p>
             
             <div className="flex items-end gap-3 mb-1">
-              <span className="text-5xl font-extrabold">₹9,999</span>
+              <span className="text-5xl font-extrabold">₹16,999</span>
               <span className="text-lg line-through text-white/60 mb-1">₹35,000</span>
             </div>
             <p className="text-xs text-white/90 bg-white/20 inline-block px-3 py-1 rounded-sm  mt-3 backdrop-blur-sm">
