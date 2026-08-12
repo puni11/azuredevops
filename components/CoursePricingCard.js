@@ -101,7 +101,7 @@ const CoursePricingCard = () => {
           </a>
 
           {/* Enroll Button */}
-          <a href="https://rzp.io/rzp/sM9Ufce" id="enroll_now_pricing" className="bg-gradient-to-b from-[#9D44CF] to-[#7426A3] hover:from-[#b057e3] hover:to-[#8431b8] rounded-lg p-3.5 flex flex-col items-center justify-center transition-all shadow-md w-full">
+          <a href="https://pages.razorpay.com/pl_TMV1mz3MiGiZhF/view" id="enroll_now_pricing" className="bg-gradient-to-b from-[#9D44CF] to-[#7426A3] hover:from-[#b057e3] hover:to-[#8431b8] rounded-lg p-3.5 flex flex-col items-center justify-center transition-all shadow-md w-full">
             <div className="flex items-center gap-2 font-bold text-lg text-white mb-0.5">
                <CreditCard size={20} />
                Enroll Now – ₹16,999

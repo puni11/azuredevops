@@ -31,7 +31,7 @@ export const CTA = ({ isHomepage = true }) => {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row justify-center md:justify-start items-center gap-4 w-full mb-10 animate-roll">
             
-            <a id='enroll_btn_cta' href={isHomepage ? 'https://rzp.io/rzp/sM9Ufce' : '#formSub'} target='_blank' className="group relative overflow-hidden flex items-center justify-center w-full sm:w-auto px-10 py-3.5 text-sm md:text-base font-bold text-gray-900 rounded-md cursor-pointer bg-gradient-to-b from-white to-gray-300 shadow-lg">
+            <a id='enroll_btn_cta' href={isHomepage ? 'https://pages.razorpay.com/pl_TMV1mz3MiGiZhF/view' : '#formSub'} target='_blank' className="group relative overflow-hidden flex items-center justify-center w-full sm:w-auto px-10 py-3.5 text-sm md:text-base font-bold text-gray-900 rounded-md cursor-pointer bg-gradient-to-b from-white to-gray-300 shadow-lg">
               <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/70 to-transparent group-hover:translate-x-full transition-transform duration-1000"></span>
               <span className="relative z-10 flex items-center justify-center gap-2">
                 <SquareArrowOutUpRightIcon
